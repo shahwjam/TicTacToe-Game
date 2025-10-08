@@ -1,7 +1,7 @@
 #
-# hw9pr3.py
+
 #
-# Name: Your Name Here
+# Name: Shahwan Alchomer
 #
 
 # TTT-class
