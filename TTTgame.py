@@ -1,9 +1,4 @@
-#
-
-#
 # Name: Shahwan Alchomer
-#
-
 # TTT-class
 # game-play AND visualization!
 
